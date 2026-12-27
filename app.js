@@ -160,7 +160,7 @@ function showContactNotification(name) {
   notification.setAttribute("role", "alert");
 
   const p = document.createElement("p");
-  p.textContent = `Opening your email client for ${name}. Direct channels: farhanbashir327426@gmail.com | +91 6006048125`;
+  p.textContent = `Opening your email client for ${name}. Direct channels: farhanbashir327426@gmail.com | +91 7889971493`;
   notification.appendChild(p);
   document.body.appendChild(notification);
 
