@@ -55,6 +55,7 @@ function startPortfolioEngine() {
   PortfolioState.init();
   initThemeEngine();
   initMobileNavigation();
+  initImageFallbacks();
   initContactForm();
   initScrollObserver();
   attachResizeObserver();
@@ -122,6 +123,18 @@ function initMobileNavigation() {
 /* ==========================================================================
    3. Contact Form Submission Lifecycle
    ========================================================================== */
+function initImageFallbacks() {
+  document.querySelectorAll("img[data-fallback]").forEach((img) => {
+    img.addEventListener("error", function handleImgError() {
+      const fallback = img.getAttribute("data-fallback");
+      if (fallback) {
+        img.removeAttribute("data-fallback");
+        img.src = fallback;
+      }
+    }, { once: true });
+  });
+}
+
 function initContactForm() {
   const form = document.getElementById("contactForm");
   if (!form) return;

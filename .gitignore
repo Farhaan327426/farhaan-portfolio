@@ -1,0 +1,17 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Debug & CLI logs
+*.log
+firebase-debug.log
+firebase-debug.*.log
+
+# Vercel & build artifacts
+.vercel
+node_modules
+
+# OS files
+.DS_Store
+Thumbs.db
