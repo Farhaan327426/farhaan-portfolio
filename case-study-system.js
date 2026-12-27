@@ -17,9 +17,9 @@ const CaseStudySystem = {
       tag: "CIVIC TECH · PUBLIC REPOSITORY",
       title: "SAFAR",
       subtitle: "Independent J&K Fare & Route Reference",
-      heroImg: "assets/safar_corridor_hero.jpg",
+      heroImg: "assets/screenshot_safar.jpg",
       beforeImg: "assets/dispatch_manual_before.jpg",
-      afterImg: "assets/dispatch_live_after.jpg",
+      afterImg: "assets/screenshot_safar.jpg",
       stats: [
         { label: "Focus", value: "Transparent", unit: "verified-only fares" },
         { label: "Offline Slip", value: "QR", unit: "reference record" },
@@ -33,7 +33,7 @@ const CaseStudySystem = {
       ],
       gallery: [
         {
-          img: "assets/ui_live_tracking.jpg",
+          img: "assets/screenshot_safar.jpg",
           title: "Route-to-Fare Checker",
           description: "Simple fare lookup designed to show verified-only rates instead of guessing unverified fares."
         },
@@ -59,9 +59,9 @@ const CaseStudySystem = {
       tag: "REAL ESTATE PLATFORM · CLIENT PROJECT",
       title: "BHAT Properties",
       subtitle: "Modern Real Estate Website · Srinagar",
-      heroImg: "assets/safar_corridor_hero.jpg",
+      heroImg: "assets/screenshot_bhat.jpg",
       beforeImg: "assets/dispatch_manual_before.jpg",
-      afterImg: "assets/dispatch_live_after.jpg",
+      afterImg: "assets/screenshot_bhat.jpg",
       stats: [
         { label: "Service Sections", value: 6, unit: "dedicated pages" },
         { label: "Listings", value: "Filterable", unit: "shareable links" },
@@ -75,7 +75,7 @@ const CaseStudySystem = {
       ],
       gallery: [
         {
-          img: "assets/ui_live_tracking.jpg",
+          img: "assets/screenshot_bhat.jpg",
           title: "Property Directory & Inquiries",
           description: "Filterable and sortable property directory with shareable listing pages and instant WhatsApp and email inquiries."
         }
@@ -94,9 +94,9 @@ const CaseStudySystem = {
       tag: "INTERIOR & WOODWORK · CLIENT PROJECT",
       title: "WOODCRAFT",
       subtitle: "Interior Design & Custom Woodwork · Srinagar",
-      heroImg: "assets/safar_corridor_hero.jpg",
+      heroImg: "assets/screenshot_woodcraft.jpg",
       beforeImg: "assets/dispatch_manual_before.jpg",
-      afterImg: "assets/dispatch_live_after.jpg",
+      afterImg: "assets/screenshot_woodcraft.jpg",
       stats: [
         { label: "Services", value: 6, unit: "woodwork categories" },
         { label: "Portfolio", value: "Lightbox", unit: "filterable gallery" },
@@ -110,7 +110,7 @@ const CaseStudySystem = {
       ],
       gallery: [
         {
-          img: "assets/ui_offline_navigation.jpg",
+          img: "assets/screenshot_woodcraft.jpg",
           title: "Gallery & Quote Requests",
           description: "Filterable project gallery with lightbox preview, six custom woodwork service categories, and direct WhatsApp quote requests."
         }
@@ -129,9 +129,9 @@ const CaseStudySystem = {
       tag: "PERSONAL WEBSITE · PUBLIC REPOSITORY",
       title: "Developer Portfolio",
       subtitle: "Editorial Dual-Theme Portfolio Website",
-      heroImg: "assets/safar_corridor_hero.jpg",
+      heroImg: "assets/screenshot_portfolio.jpg",
       beforeImg: "assets/dispatch_manual_before.jpg",
-      afterImg: "assets/dispatch_live_after.jpg",
+      afterImg: "assets/screenshot_portfolio.jpg",
       stats: [
         { label: "Projects", value: 4, unit: "featured builds" },
         { label: "Themes", value: 2, unit: "dark & light" },
@@ -145,7 +145,7 @@ const CaseStudySystem = {
       ],
       gallery: [
         {
-          img: "assets/ui_live_tracking.jpg",
+          img: "assets/screenshot_portfolio.jpg",
           title: "Responsive Editorial Layout",
           description: "Clean, fast-loading portfolio with a dark and light toggle and interactive project overview cards."
         }
