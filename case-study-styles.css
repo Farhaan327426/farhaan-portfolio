@@ -150,7 +150,7 @@
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(10, 10, 10, 0.7) 0%, rgba(10, 10, 10, 0.4) 100%);
+  background: linear-gradient(135deg, rgba(10, 10, 10, 0.86) 0%, rgba(10, 10, 10, 0.72) 100%);
 }
 
 .hero-content {
