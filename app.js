@@ -129,30 +129,15 @@ function initContactForm() {
   form.addEventListener("submit", (e) => {
     e.preventDefault();
 
-    const submitBtn = form.querySelector('button[type="submit"]');
-    const nameInput = document.getElementById("userName");
-    const name = nameInput?.value.trim() || "there";
+    const name = document.getElementById("userName")?.value.trim() || "";
+    const email = document.getElementById("userEmail")?.value.trim() || "";
+    const message = document.getElementById("userMessage")?.value.trim() || "";
 
-    if (!submitBtn) return;
+    const subject = encodeURIComponent(`Portfolio Inquiry from ${name || "Visitor"}`);
+    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+    window.location.href = `mailto:farhanbashir327426@gmail.com?subject=${subject}&body=${body}`;
 
-    const originalText = submitBtn.textContent;
-    submitBtn.textContent = "DISPATCHING…";
-    submitBtn.disabled = true;
-    submitBtn.setAttribute("data-state", "loading");
-
-    setTimeout(() => {
-      submitBtn.setAttribute("data-state", "success");
-      submitBtn.textContent = "MESSAGE RECEIVED";
-
-      setTimeout(() => {
-        submitBtn.textContent = originalText;
-        submitBtn.disabled = false;
-        submitBtn.setAttribute("data-state", "idle");
-        form.reset();
-
-        showContactNotification(name);
-      }, 1200);
-    }, 500);
+    showContactNotification(name || "there");
   });
 }
 
@@ -160,15 +145,16 @@ function showContactNotification(name) {
   const notification = document.createElement("div");
   notification.className = "contact-notification";
   notification.setAttribute("role", "alert");
-  notification.innerHTML = `
-    <p>Message recorded for <strong>${name}</strong>. Direct channels: <strong>farhanbashir327426@gmail.com</strong> | <strong>+91 6006048125</strong></p>
-  `;
+
+  const p = document.createElement("p");
+  p.textContent = `Opening your email client for ${name}. Direct channels: farhanbashir327426@gmail.com | +91 6006048125`;
+  notification.appendChild(p);
   document.body.appendChild(notification);
 
   setTimeout(() => {
     notification.classList.add("fade-out");
     setTimeout(() => notification.remove(), 300);
-  }, 4000);
+  }, 5000);
 }
 
 /* ==========================================================================

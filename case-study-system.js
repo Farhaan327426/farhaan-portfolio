@@ -13,152 +13,150 @@ const CaseStudySystem = {
   },
 
   modules: {
-    telemetry: {
-      tag: "SYS_01 // REAL-TIME TRANSIT & TELEMETRY",
-      title: "Live Route Intelligence Engine",
-      subtitle: "High-Throughput Spatial Ingestion & Predictive Dispatch",
+    safar: {
+      tag: "PRJ_01 // CIVIC TECH · PUBLIC REPO",
+      title: "SAFAR — Independent J&K Fare & Route Reference",
+      subtitle: "Fail-Closed Fare Verification & Source-Verified Grievance Directory",
       heroImg: "assets/safar_corridor_hero.jpg",
       beforeImg: "assets/dispatch_manual_before.jpg",
       afterImg: "assets/dispatch_live_after.jpg",
       stats: [
-        { label: "Commuters Reached", value: 50000, unit: "" },
-        { label: "Dispatch Latency", value: 25, unit: "ms" },
-        { label: "Mountain Routes", value: 40, unit: "+" }
+        { label: "Vehicle Classes Modeled", value: 14, unit: "pending S.O. 126" },
+        { label: "Priority Corridors", value: 8, unit: "pending verification" },
+        { label: "Verified Tariffs", value: 0, unit: "fail-closed policy" }
       ],
       metrics: [
-        { label: "Concurrent Connections", value: 10000 },
-        { label: "Aggregate GPS Updates/s", value: 50000 },
-        { label: "Cache Hit Ratio", value: "94.2%", isPercent: true },
-        { label: "Spatial Index", value: "PostGIS" }
+        { label: "Frontend", value: "React 18 + Vite 6" },
+        { label: "Typing & Styling", value: "TS 7 + Tailwind 3" },
+        { label: "Testing", value: "node --test" },
+        { label: "Offline Slip", value: "QR Code (Non-Govt)" }
       ],
       gallery: [
         {
           img: "assets/ui_live_tracking.jpg",
-          title: "Live Tracking Dashboard",
-          description: "Real-time GPS updates delivered sub-25ms. Commuters see next bus arrival, ETA confidence, and delay alerts."
+          title: "Fail-Closed Fare Checker",
+          description: "Shows 'Fare not yet verified' instead of guessing when Gazette PDFs or implementing schedules have not yet been verified."
         },
         {
           img: "assets/ui_offline_navigation.jpg",
-          title: "Route Optimization Engine",
-          description: "Multi-modal synthesis: fixed buses + shared cabs + walking. Pareto-optimal journeys computed in 40ms."
-        }
-      ],
-      canvasConfig: {
-        routeWaypoints: [
-          { lat: 34.0837, lng: 74.7973, name: "Srinagar Terminal" },
-          { lat: 34.2657, lng: 75.3346, name: "Gulmarg Junction" },
-          { lat: 34.2601, lng: 75.2994, name: "Mountain Pass" },
-          { lat: 34.2604, lng: 75.3300, name: "High Altitude Corridor" }
-        ],
-        busCount: 12,
-        gpsSampleRate: 50
-      }
-    },
-
-    pass: {
-      tag: "SYS_02 // CONTACTLESS CRYPTOGRAPHY",
-      title: "Smart Booking & Offline Cryptographic Pass",
-      subtitle: "HMAC-SHA256 Offline Asymmetric Ticket Validation",
-      heroImg: "assets/safar_corridor_hero.jpg",
-      beforeImg: "assets/dispatch_manual_before.jpg",
-      afterImg: "assets/dispatch_live_after.jpg",
-      stats: [
-        { label: "Offline Verification", value: 100, unit: "%" },
-        { label: "POS Check Time", value: 1, unit: "ms" },
-        { label: "Routes Protected", value: 40, unit: "+" }
-      ],
-      metrics: [
-        { label: "Crypto Standard", value: "HMAC-SHA256" },
-        { label: "Offline Mode", value: "100%" },
-        { label: "DB Locking", value: "Row-Level" },
-        { label: "Anti-Replay", value: "Nonce Salt" }
-      ],
-      gallery: [
-        {
-          img: "assets/ui_live_tracking.jpg",
-          title: "Offline Ticket Generation",
-          description: "HMAC-SHA256 signed locally. No internet required. Conductor validates on handheld device."
-        }
-      ],
-      canvasConfig: {
-        routeWaypoints: [
-          { lat: 34.0837, lng: 74.7973, name: "Srinagar" },
-          { lat: 34.2657, lng: 75.3346, name: "Gulmarg" }
-        ],
-        busCount: 8,
-        gpsSampleRate: 30
-      }
-    },
-
-    navigation: {
-      tag: "SYS_03 // RESILIENT MOUNTAIN NAVIGATION",
-      title: "Offline Transit & J&K Bus Network",
-      subtitle: "Edge Vector Tiling & USSD/SMS Automated Gateway",
-      heroImg: "assets/safar_corridor_hero.jpg",
-      beforeImg: "assets/dispatch_manual_before.jpg",
-      afterImg: "assets/dispatch_live_after.jpg",
-      stats: [
-        { label: "Stops Mapped", value: 40, unit: "+" },
-        { label: "Cache Footprint", value: 18, unit: "MB" },
-        { label: "Coverage Area", value: 3500, unit: "km²" }
-      ],
-      metrics: [
-        { label: "Vector Tiles", value: "Compressed" },
-        { label: "Fallback Channel", value: "2G USSD/SMS" },
-        { label: "Map Rendering", value: "12ms" },
-        { label: "Offline Storage", value: "SQLite" }
-      ],
-      gallery: [
-        {
-          img: "assets/ui_offline_navigation.jpg",
-          title: "Offline Vector Maps",
-          description: "Full mountain network in 18MB cache. Turn-by-turn directions work without cellular."
+          title: "Verified Helplines & Comparison Draft",
+          description: "Separates emergency (112, 108, 181), NHAI (1033), and JKRTC contacts with scope notes and editable external complaint drafts."
         }
       ],
       canvasConfig: {
         routeWaypoints: [
           { lat: 34.0837, lng: 74.7973, name: "Srinagar" },
           { lat: 34.2657, lng: 75.3346, name: "Gulmarg" },
-          { lat: 34.1500, lng: 75.5000, name: "Sonamarg" }
+          { lat: 34.2601, lng: 75.2994, name: "Baramulla" },
+          { lat: 34.2604, lng: 75.3300, name: "Anantnag" }
         ],
-        busCount: 10,
-        gpsSampleRate: 20
+        busCount: 8,
+        gpsSampleRate: 30
       }
     },
 
-    itinerary: {
-      tag: "SYS_04 // ALGORITHMIC ROUTE OPTIMIZATION",
-      title: "AI Multi-Modal Itinerary Engine",
-      subtitle: "Multi-Objective Heuristic A* Pareto Search Kernel",
+    bhat: {
+      tag: "PRJ_02 // REAL ESTATE PLATFORM",
+      title: "BHAT Properties — Srinagar Real Estate Website",
+      subtitle: "Next.js 15 App Router · Dooru Bemina, Srinagar",
       heroImg: "assets/safar_corridor_hero.jpg",
       beforeImg: "assets/dispatch_manual_before.jpg",
       afterImg: "assets/dispatch_live_after.jpg",
       stats: [
-        { label: "Search Latency", value: 40, unit: "ms" },
-        { label: "Cache Hit Ratio", value: 94.2, unit: "%" },
-        { label: "Route Options", value: 3, unit: "-5 per journey" }
+        { label: "Service Sections", value: 6, unit: "categories" },
+        { label: "Next.js Version", value: 15, unit: "App Router" },
+        { label: "Fake Listings", value: 0, unit: "verified only" }
       ],
       metrics: [
-        { label: "Search Kernel", value: "A* Pareto" },
-        { label: "Framework", value: "FastAPI" },
-        { label: "Weather Integration", value: "Real-Time" },
-        { label: "Multi-Modal", value: "Bus+Cab+Walk" }
+        { label: "Stack", value: "Next 15 + React 19" },
+        { label: "Validation", value: "Zod (Client/Server)" },
+        { label: "Contact API", value: "Resend / 503 WA" },
+        { label: "SEO", value: "JSON-LD + Sitemap" }
       ],
       gallery: [
         {
           img: "assets/ui_live_tracking.jpg",
-          title: "Pareto Journey Synthesis",
-          description: "Multiple optimal routes ranked by time/cost/comfort. Dynamic weather penalties adjust elevation penalties."
+          title: "Filterable Property Directory",
+          description: "Shareable URL search parameters, honest empty states, and individual /properties/[slug] pages with prefilled WhatsApp inquiries."
         }
       ],
       canvasConfig: {
         routeWaypoints: [
-          { lat: 34.0837, lng: 74.7973, name: "Start" },
-          { lat: 34.1500, lng: 75.1000, name: "Transfer Hub" },
-          { lat: 34.2657, lng: 75.3346, name: "Destination" }
+          { lat: 34.0837, lng: 74.7973, name: "Dooru Bemina" },
+          { lat: 34.1000, lng: 74.8200, name: "Srinagar" }
         ],
-        busCount: 6,
-        gpsSampleRate: 40
+        busCount: 4,
+        gpsSampleRate: 20
+      }
+    },
+
+    woodcraft: {
+      tag: "PRJ_03 // INTERIOR & WOODWORK STUDIO",
+      title: "WOODCRAFT — Interior Design & Custom Woodwork",
+      subtitle: "Next.js 15 App Router · Dooru Bemina, Srinagar",
+      heroImg: "assets/safar_corridor_hero.jpg",
+      beforeImg: "assets/dispatch_manual_before.jpg",
+      afterImg: "assets/dispatch_live_after.jpg",
+      stats: [
+        { label: "Service Categories", value: 6, unit: "custom woodwork" },
+        { label: "Next.js Version", value: 15, unit: "App Router" },
+        { label: "Fake Reviews", value: 0, unit: "hidden until real" }
+      ],
+      metrics: [
+        { label: "Stack", value: "Next 15 + React 19" },
+        { label: "Styling", value: "Tailwind CSS v4" },
+        { label: "Gallery", value: "Filter + Lightbox" },
+        { label: "Contact API", value: "Resend / 503 WA" }
+      ],
+      gallery: [
+        {
+          img: "assets/ui_offline_navigation.jpg",
+          title: "Service Quote Builder",
+          description: "Warm walnut-and-teak editorial aesthetic with 6 service categories, interactive lightbox gallery, and one-click WhatsApp quote fallback."
+        }
+      ],
+      canvasConfig: {
+        routeWaypoints: [
+          { lat: 34.0837, lng: 74.7973, name: "Dooru Bemina" },
+          { lat: 34.1200, lng: 74.8400, name: "Srinagar Studio" }
+        ],
+        busCount: 4,
+        gpsSampleRate: 20
+      }
+    },
+
+    portfolio: {
+      tag: "PRJ_04 // PERSONAL SITE · PUBLIC REPO",
+      title: "Farhaan Bashir — Editorial Portfolio",
+      subtitle: "Zero-Build HTML/CSS/JS · GitHub Pages CI/CD",
+      heroImg: "assets/safar_corridor_hero.jpg",
+      beforeImg: "assets/dispatch_manual_before.jpg",
+      afterImg: "assets/dispatch_live_after.jpg",
+      stats: [
+        { label: "Projects Featured", value: 4, unit: "real builds" },
+        { label: "Color Themes", value: 2, unit: "Dark / Light" },
+        { label: "Build Step", value: 0, unit: "static deploy" }
+      ],
+      metrics: [
+        { label: "Typography", value: "Newsreader + Mono" },
+        { label: "Hosting", value: "GitHub Pages" },
+        { label: "Contact Flow", value: "Honest mailto:" },
+        { label: "Accessibility", value: "Keyboard + ARIA" }
+      ],
+      gallery: [
+        {
+          img: "assets/ui_live_tracking.jpg",
+          title: "Editorial Dual-Theme Portfolio",
+          description: "Responsive portfolio showcasing real civic-tech and Next.js client work with keyboard-accessible case study navigation."
+        }
+      ],
+      canvasConfig: {
+        routeWaypoints: [
+          { lat: 34.0837, lng: 74.7973, name: "GitHub" },
+          { lat: 34.1500, lng: 74.9000, name: "Pages" }
+        ],
+        busCount: 3,
+        gpsSampleRate: 15
       }
     }
   },
@@ -272,17 +270,17 @@ const CaseStudySystem = {
       if (!this.state.isOpen) return;
 
       if (e.key === "Escape") this.close();
-      if (e.key === "1") this.switchModule("telemetry");
-      if (e.key === "2") this.switchModule("pass");
-      if (e.key === "3") this.switchModule("navigation");
-      if (e.key === "4") this.switchModule("itinerary");
+      if (e.key === "1") this.switchModule("safar");
+      if (e.key === "2") this.switchModule("bhat");
+      if (e.key === "3") this.switchModule("woodcraft");
+      if (e.key === "4") this.switchModule("portfolio");
       if (e.key === "ArrowLeft") this.prevGallerySlide();
       if (e.key === "ArrowRight") this.nextGallerySlide();
     });
   },
 
   open(moduleId) {
-    if (!this.modules[moduleId]) moduleId = "telemetry";
+    if (!this.modules[moduleId]) moduleId = "safar";
 
     this.state.currentModule = moduleId;
     this.state.isOpen = true;
@@ -385,8 +383,8 @@ const CaseStudySystem = {
 
   renderModuleSwitcher() {
     const switcher = document.getElementById("moduleSwitcher");
-    const modules = ["telemetry", "pass", "navigation", "itinerary"];
-    const labels = ["Telemetry", "Ticketing", "Maps", "Routing"];
+    const modules = ["safar", "bhat", "woodcraft", "portfolio"];
+    const labels = ["SAFAR", "BHAT Properties", "WOODCRAFT", "Portfolio"];
 
     const html = modules
       .map(

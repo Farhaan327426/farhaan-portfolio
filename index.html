@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>Farhaan Bashir — Founder &amp; Lead Engineer, SAFARapp</title>
-  <meta name="description" content="Portfolio of Farhaan Bashir, Founder &amp; Lead Engineer behind SAFARapp. Engineering real-time transit telemetry, offline cryptographic validation, and multi-modal routing heuristics.">
+  <title>Farhaan Bashir — Software Engineer &amp; Builder</title>
+  <meta name="description" content="Portfolio of Farhaan Bashir — building civic-tech tools and production web platforms in Kashmir: SAFAR (J&amp;K Fare Reference), BHAT Properties, and WOODCRAFT.">
   <meta name="author" content="Farhaan Bashir">
   
   <!-- Dual-Typeface System: Newsreader (Display & Editorial) + Space Mono (Data & Technical UI) -->
@@ -57,20 +57,20 @@
     <section class="hero shell">
       <div class="hero-kicker">
         <span class="status-dot"></span>
-        <span class="location-tag">Active / Transit AI &amp; Spatial Telemetry · Kashmir, India</span>
+        <span class="location-tag">Active / Civic Tech &amp; Production Web · Srinagar, Kashmir</span>
       </div>
 
       <div class="hero-grid">
         <div class="hero-headline-box">
           <h1 class="hero-title">
-            Engineering the <em class="serif-italic">journey</em> behind modern transit.
+            Building <em class="serif-italic">honest, resilient</em> software for Kashmir.
           </h1>
           <p class="hero-bio-copy">
-            Software engineer and founder behind SAFARapp. Specializing in Kalman-filtered vehicle telemetry, offline-first cryptographic validation, and multi-modal A* heuristic routing engines built for complex mountain corridors.
+            Software engineer based in Srinagar. Creator of SAFAR (an independent J&amp;K fare and route reference built on fail-closed verification), plus production Next.js platforms for local businesses including BHAT Properties and WOODCRAFT.
           </p>
           <div class="hero-actions">
             <a class="btn-primary" href="#work">
-              Explore Systems ↓
+              Explore Projects ↓
             </a>
             <a class="btn-secondary" href="mailto:farhanbashir327426@gmail.com">
               Direct Inquiries ↗
@@ -81,7 +81,7 @@
         <div class="hero-avatar-box">
           <div class="avatar-frame">
             <img src="profile.jpg" alt="Farhaan Bashir" class="avatar-img" onerror="this.onerror=null; this.src='profile.jpg.jpeg';">
-            <div class="avatar-badge">FARHAAN BASHIR / FOUNDER, SAFARapp</div>
+            <div class="avatar-badge">FARHAAN BASHIR / ENGINEER, SRINAGAR</div>
           </div>
         </div>
       </div>
@@ -91,225 +91,239 @@
     <section class="section-pad projects-section" id="work">
       <div class="shell">
         <div class="section-intro">
-          <span class="section-tag">01 / Production Systems</span>
-          <h2 class="section-title">Engineering Builds</h2>
-          <p>Production systems solving real problems in mountain transit: live coordination without internet, cryptographic ticketing offline, and resilient routing across remote corridors.</p>
+          <span class="section-tag">01 / Selected Work</span>
+          <h2 class="section-title">Projects &amp; Builds</h2>
+          <p>Real-world applications built with strict honesty and zero fabricated data — from civic-tech fare verification to production Next.js websites with real WhatsApp and email workflows.</p>
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1: Telemetry -->
+          <!-- Project 1: SAFAR -->
           <article class="project-card">
             <div class="project-header">
-              <div class="project-category">Real-Time Coordination</div>
-              <h3 class="project-title">50,000 people now know when their bus arrives</h3>
-              <p class="project-subtitle">Live GPS tracking from buses moving through Himalayan valleys. Positions update every 2 seconds. Works with intermittent cellular in high-altitude corridors.</p>
+              <div class="project-category">Civic Tech · Public Repo</div>
+              <h3 class="project-title">SAFAR — Independent J&amp;K Fare &amp; Route Reference</h3>
+              <p class="project-subtitle">An independent passenger fare-transparency reference for unpartnered commercial transport across Jammu &amp; Kashmir — Sumos, Matadors, Tata Magic, autos, e-autos, e-rickshaws, and taxis.</p>
             </div>
 
             <div class="project-facts">
               <div class="fact metric">
-                <span class="fact-label">Signal Latency</span>
-                <span class="fact-value">25ms</span>
+                <span class="fact-label">Verification Policy</span>
+                <span class="fact-value">Fail-Closed</span>
               </div>
               <div class="fact">
-                <span class="fact-label">Scale</span>
-                <span class="fact-value">10,000+ simultaneous users tracking live buses</span>
+                <span class="fact-label">Core Flow</span>
+                <span class="fact-value">From → To → Vehicle → Fare checker that withholds unverified rates instead of guessing, plus a non-accusatory fare comparison draft builder.</span>
               </div>
               <div class="fact">
-                <span class="fact-label">Problem Solved</span>
-                <span class="fact-value">Kalman filtering eliminates mountain multipath reflection. Raw GPS noise from valley cliffs smoothed to accurate position.</span>
+                <span class="fact-label">Key Features</span>
+                <span class="fact-value">Personal offline QR journey slip (clearly marked non-government), IST effective-window guards, schema/precedence checks, and a source-verified emergency/grievance directory (112, 108, 181, NHAI 1033, JKRTC).</span>
+              </div>
+              <div class="fact">
+                <span class="fact-label">Current Status</span>
+                <span class="fact-value">0 / 14 vehicle tariffs &amp; 0 / 8 priority corridors verified yet — awaiting official S.O. 126 PDF &amp; implementing schedules.</span>
               </div>
             </div>
 
             <div class="project-tech">
-              <span class="tech-tag">Node.js</span>
-              <span class="tech-tag">Redis Streams</span>
-              <span class="tech-tag">WebSocket</span>
-              <span class="tech-tag">PostGIS</span>
+              <span class="tech-tag">React 18</span>
+              <span class="tech-tag">Vite 6</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">qrcode</span>
+              <span class="tech-tag">node --test</span>
+            </div>
+
+            <div class="project-cta" style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap;">
+              <button class="project-link modal-trigger-btn" data-module="safar" data-case-study="safar" aria-label="Open project overview for SAFAR">
+                Project Overview →
+              </button>
+              <a href="https://github.com/Farhaan327426/SafarApp" target="_blank" rel="noopener" class="btn-secondary" style="padding:0.45rem 0.9rem; font-size:0.78rem;">
+                GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: BHAT Properties -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-category">Real Estate Platform · Client Build</div>
+              <h3 class="project-title">BHAT Properties — Srinagar Real Estate Website</h3>
+              <p class="project-subtitle">Official web platform for a local real estate service in Dooru Bemina, Srinagar, built with zero fabricated listings, invented prices, or fake form confirmations.</p>
+            </div>
+
+            <div class="project-facts">
+              <div class="fact metric">
+                <span class="fact-label">Service Pages</span>
+                <span class="fact-value">6 Categories</span>
+              </div>
+              <div class="fact">
+                <span class="fact-label">Highlights</span>
+                <span class="fact-value">Filterable &amp; sortable <code>/properties</code> directory with shareable URL parameters, dynamic <code>/properties/[slug]</code> pages, and automatic <code>sitemap.xml</code> / <code>robots.txt</code>.</span>
+              </div>
+              <div class="fact">
+                <span class="fact-label">Inquiry Stack</span>
+                <span class="fact-value">Zod-validated <code>/api/contact</code> route (Resend or webhook, honeypot, rate limiting) with honest HTTP 503 fallback to prefilled WhatsApp inquiries.</span>
+              </div>
+            </div>
+
+            <div class="project-tech">
+              <span class="tech-tag">Next.js 15</span>
+              <span class="tech-tag">React 19</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Tailwind v4</span>
+              <span class="tech-tag">Motion</span>
+              <span class="tech-tag">Zod</span>
             </div>
 
             <div class="project-cta">
-              <button class="project-link modal-trigger-btn" data-module="telemetry" data-case-study="telemetry" aria-label="Open architecture deep-dive for Live Route Intelligence Engine">
-                Architecture Deep-Dive →
+              <button class="project-link modal-trigger-btn" data-module="bhat" data-case-study="bhat" aria-label="Open project overview for BHAT Properties">
+                Project Overview →
               </button>
             </div>
           </article>
 
-          <!-- Project 2: Ticketing -->
+          <!-- Project 3: WOODCRAFT -->
           <article class="project-card">
             <div class="project-header">
-              <div class="project-category">Offline-First Security</div>
-              <h3 class="project-title">Tickets validate without internet</h3>
-              <p class="project-subtitle">Conductors on handheld devices verify cryptographic signatures locally. No network required. Anti-replay nonces prevent ticket duplication.</p>
+              <div class="project-category">Interior &amp; Woodwork Studio · Client Build</div>
+              <h3 class="project-title">WOODCRAFT — Interior Design &amp; Custom Woodwork</h3>
+              <p class="project-subtitle">Production Next.js website for an interior design and custom woodwork studio in Dooru Bemina, Srinagar, pairing warm editorial design with local SEO.</p>
             </div>
 
             <div class="project-facts">
               <div class="fact metric">
-                <span class="fact-label">Verification Time</span>
-                <span class="fact-value">1ms</span>
+                <span class="fact-label">Design System</span>
+                <span class="fact-value">Walnut &amp; Teak</span>
               </div>
               <div class="fact">
-                <span class="fact-label">Connectivity Required</span>
-                <span class="fact-value">0%. Works on 2G devices.</span>
+                <span class="fact-label">Highlights</span>
+                <span class="fact-value">Filterable “Our Work” gallery with lightbox, 6 service categories with a WhatsApp quote builder, JSON-LD schema, and accessible Motion animations.</span>
               </div>
               <div class="fact">
-                <span class="fact-label">Problem Solved</span>
-                <span class="fact-value">HMAC-SHA256 signatures + row-level PostgreSQL locks prevent concurrent overbooking on high-demand routes.</span>
+                <span class="fact-label">Inquiry Stack</span>
+                <span class="fact-value">Server-side <code>POST /api/contact</code> with Zod validation, Resend/webhook delivery, and one-click WhatsApp fallback when unconfigured.</span>
               </div>
             </div>
 
             <div class="project-tech">
-              <span class="tech-tag">HMAC-SHA256</span>
-              <span class="tech-tag">PostgreSQL</span>
-              <span class="tech-tag">Flutter</span>
-              <span class="tech-tag">PWA</span>
+              <span class="tech-tag">Next.js 15</span>
+              <span class="tech-tag">React 19</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Tailwind v4</span>
+              <span class="tech-tag">Motion</span>
+              <span class="tech-tag">Zod</span>
             </div>
 
             <div class="project-cta">
-              <button class="project-link modal-trigger-btn" data-module="pass" data-case-study="pass" aria-label="Open architecture deep-dive for Smart Booking & Offline Pass">
-                Architecture Deep-Dive →
+              <button class="project-link modal-trigger-btn" data-module="woodcraft" data-case-study="woodcraft" aria-label="Open project overview for WOODCRAFT">
+                Project Overview →
               </button>
             </div>
           </article>
 
-          <!-- Project 3: Navigation -->
+          <!-- Project 4: Portfolio -->
           <article class="project-card">
             <div class="project-header">
-              <div class="project-category">Resilient Routing</div>
-              <h3 class="project-title">Navigate mountain routes without cellular</h3>
-              <p class="project-subtitle">Full valley network compressed into 18MB local cache. SMS/USSD fallback for feature phone users who can't run a smartphone app.</p>
+              <div class="project-category">Personal Site · Public Repo</div>
+              <h3 class="project-title">Editorial Developer Portfolio &amp; Case Study Viewer</h3>
+              <p class="project-subtitle">Lightweight, zero-build static portfolio deployed via GitHub Actions to GitHub Pages, featuring a dual-theme editorial layout (Newsreader + Space Mono) and honest mailto-backed inquiries.</p>
             </div>
 
             <div class="project-facts">
               <div class="fact metric">
-                <span class="fact-label">Cache Footprint</span>
-                <span class="fact-value">18MB</span>
+                <span class="fact-label">Build Overhead</span>
+                <span class="fact-value">Zero</span>
               </div>
               <div class="fact">
-                <span class="fact-label">Coverage</span>
-                <span class="fact-value">40+ mountain stops across 3,500 km² of corridors</span>
-              </div>
-              <div class="fact">
-                <span class="fact-label">Problem Solved</span>
-                <span class="fact-value">Hierarchical vector tiles + on-device graph traversal. Feature phone users query routes via SMS shortcodes.</span>
+                <span class="fact-label">Architecture</span>
+                <span class="fact-value">Semantic HTML, modular CSS custom properties (Dark / Light themes), interactive project overview modal, and automated GitHub Pages deployment.</span>
               </div>
             </div>
 
             <div class="project-tech">
-              <span class="tech-tag">Mapbox GL</span>
-              <span class="tech-tag">SQLite</span>
-              <span class="tech-tag">USSD Gateway</span>
-              <span class="tech-tag">Vector Tiles</span>
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">Vanilla JS</span>
+              <span class="tech-tag">GitHub Pages</span>
             </div>
 
-            <div class="project-cta">
-              <button class="project-link modal-trigger-btn" data-module="navigation" data-case-study="navigation" aria-label="Open architecture deep-dive for Offline Transit Network">
-                Architecture Deep-Dive →
+            <div class="project-cta" style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap;">
+              <button class="project-link modal-trigger-btn" data-module="portfolio" data-case-study="portfolio" aria-label="Open project overview for Portfolio">
+                Project Overview →
               </button>
-            </div>
-          </article>
-
-          <!-- Project 4: Routing Optimization -->
-          <article class="project-card">
-            <div class="project-header">
-              <div class="project-category">Multi-Modal Intelligence</div>
-              <h3 class="project-title">Journey planner finds 3–5 optimal routes in 40 milliseconds</h3>
-              <p class="project-subtitle">Combines fixed-schedule buses, shared passenger cabs, and walking transfers. Real-time weather adjusts elevation penalties. Returns Pareto frontier of time vs. cost vs. comfort.</p>
-            </div>
-
-            <div class="project-facts">
-              <div class="fact metric">
-                <span class="fact-label">Search Latency</span>
-                <span class="fact-value">40ms</span>
-              </div>
-              <div class="fact">
-                <span class="fact-label">Cache Efficiency</span>
-                <span class="fact-value">94.2% hit ratio on road graph lookups. Sub-3ms proximity queries.</span>
-              </div>
-              <div class="fact">
-                <span class="fact-label">Problem Solved</span>
-                <span class="fact-value">Multi-objective A* Pareto search kernel. Rain/snow/elevation dynamically re-weight walking legs and transfers.</span>
-              </div>
-            </div>
-
-            <div class="project-tech">
-              <span class="tech-tag">FastAPI</span>
-              <span class="tech-tag">NetworkX</span>
-              <span class="tech-tag">OpenTripPlanner</span>
-              <span class="tech-tag">Python Async</span>
-            </div>
-
-            <div class="project-cta">
-              <button class="project-link modal-trigger-btn" data-module="itinerary" data-case-study="itinerary" aria-label="Open architecture deep-dive for AI Multi-Modal Engine">
-                Architecture Deep-Dive →
-              </button>
+              <a href="https://github.com/Farhaan327426/farhaan-portfolio" target="_blank" rel="noopener" class="btn-secondary" style="padding:0.45rem 0.9rem; font-size:0.78rem;">
+                GitHub ↗
+              </a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Section 02: Capabilities & Tech Stack (Strictly 3 Execution Domains: Infrastructure, Client, Data) -->
+    <!-- Section 02: Capabilities & Tech Stack (3 Execution Domains) -->
     <section class="section-pad capabilities-section" id="capabilities">
       <div class="shell">
         <div class="section-header">
-          <span class="section-tag">02 / Technical Arsenal</span>
+          <span class="section-tag">02 / Technical Stack</span>
           <h2 class="section-title">Execution Domains</h2>
         </div>
 
         <div class="domains-grid">
 
-          <!-- Domain 1: Infrastructure -->
+          <!-- Domain 1: Web & Frontend -->
           <div class="domain-card">
             <div class="domain-header">
               <span class="domain-index">[ 01 ]</span>
-              <h3 class="domain-title">Infrastructure</h3>
+              <h3 class="domain-title">Web &amp; Frontend</h3>
             </div>
             <p class="domain-desc">
-              High-concurrency streaming clusters, low-latency telemetry brokers, and spatial persistence stores.
+              Production React and Next.js App Router interfaces with responsive design systems and accessible motion.
             </p>
             <ul class="domain-tech-list">
-              <li><code>Redis Streams (Pub/Sub Cluster)</code></li>
-              <li><code>WebSockets (WSS Sub-25ms Ingress)</code></li>
-              <li><code>PostgreSQL / PostGIS Spatial Indexes</code></li>
-              <li><code>Docker Containerized Services</code></li>
-              <li><code>TimescaleDB Telemetry Store</code></li>
-              <li><code>USSD / Shortcode SMS Gateways</code></li>
+              <li><code>Next.js 15 (App Router, SSG / SSR)</code></li>
+              <li><code>React 18 / 19 &amp; Vite 6</code></li>
+              <li><code>TypeScript (Strict Mode &amp; @ts-check)</code></li>
+              <li><code>Tailwind CSS v3 / v4</code></li>
+              <li><code>Motion (prefers-reduced-motion)</code></li>
+              <li><code>Lucide React &amp; next/font Optimization</code></li>
             </ul>
           </div>
 
-          <!-- Domain 2: Client -->
+          <!-- Domain 2: Data & Verification -->
           <div class="domain-card">
             <div class="domain-header">
               <span class="domain-index">[ 02 ]</span>
-              <h3 class="domain-title">Client</h3>
+              <h3 class="domain-title">Data &amp; Verification</h3>
             </div>
             <p class="domain-desc">
-              Offline-first mobile runtimes, vector tile rendering, and resilient edge state persistence.
+              Schema-validated inputs, fail-closed business rules, and honest server-side inquiry handling.
             </p>
             <ul class="domain-tech-list">
-              <li><code>Flutter (Cross-Platform Commuter App)</code></li>
-              <li><code>PWA Service Workers &amp; Cache API</code></li>
-              <li><code>Mapbox GL Vector Tile Pipeline</code></li>
-              <li><code>Hive SQLite Local Key-Value Store</code></li>
-              <li><code>Zero-Connectivity POS Scanner Interface</code></li>
+              <li><code>Zod (Shared Client &amp; Server Validation)</code></li>
+              <li><code>Fail-Closed Provenance &amp; Status Guards</code></li>
+              <li><code>Next.js API Routes (Honeypot &amp; Rate Limits)</code></li>
+              <li><code>Resend API &amp; HTTPS Webhook Delivery</code></li>
+              <li><code>QR Code Generation (qrcode)</code></li>
+              <li><code>Node Native Test Runner (node --test)</code></li>
             </ul>
           </div>
 
-          <!-- Domain 3: Data -->
+          <!-- Domain 3: Delivery & Local SEO -->
           <div class="domain-card">
             <div class="domain-header">
               <span class="domain-index">[ 03 ]</span>
-              <h3 class="domain-title">Data</h3>
+              <h3 class="domain-title">Delivery &amp; Local SEO</h3>
             </div>
             <p class="domain-desc">
-              Multi-objective heuristic routing kernels, telemetry noise-smoothing math, and cryptographic signing.
+              Reliable deployments, discoverable business metadata, and pragmatic customer contact flows.
             </p>
             <ul class="domain-tech-list">
-              <li><code>Python / FastAPI Async IO Microservices</code></li>
-              <li><code>Multi-Objective A* Graph Search Kernels</code></li>
-              <li><code>Recursive Kalman Filtering Algorithms</code></li>
-              <li><code>NetworkX Spatial Graph Optimizers</code></li>
-              <li><code>HMAC-SHA256 Rolling Nonce Cryptography</code></li>
+              <li><code>Vercel &amp; GitHub Pages (Actions CI/CD)</code></li>
+              <li><code>JSON-LD Structured Data (Local SEO)</code></li>
+              <li><code>Dynamic sitemap.xml &amp; robots.txt</code></li>
+              <li><code>Prefilled WhatsApp Inquiry Builders</code></li>
+              <li><code>URL Search-Param Filterable Directories</code></li>
+              <li><code>Zero-Fabrication UX &amp; Honest Empty States</code></li>
             </ul>
           </div>
 
@@ -411,7 +425,7 @@
       <div class="footer-left">
         <span class="footer-copy">© 2026 Farhaan Bashir</span>
         <span class="footer-dot">•</span>
-        <span class="footer-tag">SAFARapp Engineering</span>
+        <span class="footer-tag">Srinagar, Kashmir · Civic Tech &amp; Web Engineering</span>
       </div>
       <div class="footer-right">
         <a href="#top" class="back-top">Back to top ↑</a>
@@ -420,7 +434,7 @@
   </footer>
 
   <!-- Application & Case Study System Logic -->
-  <script src="case-study-system.js?v=3.0"></script>
-  <script src="app.js?v=3.0"></script>
+  <script src="case-study-system.js?v=4.0"></script>
+  <script src="app.js?v=4.0"></script>
 </body>
 </html>
