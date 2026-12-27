@@ -225,6 +225,7 @@ button, input, textarea {
   color: var(--bg-base);
   border: 1px solid var(--text-primary);
   padding: 0.4rem 0.85rem;
+  white-space: nowrap;
   border-radius: var(--radius-sm);
   font-size: 0.78rem;
   font-weight: 700;
@@ -764,6 +765,8 @@ button, input, textarea {
   font-size: 0.8rem;
   font-weight: 700;
   color: var(--accent-cyan);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .domain-title {
@@ -876,7 +879,7 @@ button, input, textarea {
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--text-primary);
-  word-break: break-all;
+  overflow-wrap: anywhere;
 }
 
 .vector-arrow {

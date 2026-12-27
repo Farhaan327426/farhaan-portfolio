@@ -14,33 +14,33 @@ const CaseStudySystem = {
 
   modules: {
     safar: {
-      tag: "PRJ_01 // CIVIC TECH · PUBLIC REPO",
-      title: "SAFAR — Independent J&K Fare & Route Reference",
-      subtitle: "Fail-Closed Fare Verification & Source-Verified Grievance Directory",
+      tag: "CIVIC TECH · PUBLIC REPOSITORY",
+      title: "SAFAR",
+      subtitle: "Independent J&K Fare & Route Reference",
       heroImg: "assets/safar_corridor_hero.jpg",
       beforeImg: "assets/dispatch_manual_before.jpg",
       afterImg: "assets/dispatch_live_after.jpg",
       stats: [
-        { label: "Vehicle Classes Modeled", value: 14, unit: "pending S.O. 126" },
-        { label: "Priority Corridors", value: 8, unit: "pending verification" },
-        { label: "Verified Tariffs", value: 0, unit: "fail-closed policy" }
+        { label: "Focus", value: "Transparent", unit: "verified-only fares" },
+        { label: "Offline Slip", value: "QR", unit: "reference record" },
+        { label: "Coverage", value: "J&K", unit: "commercial transport" }
       ],
       metrics: [
-        { label: "Frontend", value: "React 18 + Vite 6" },
-        { label: "Typing & Styling", value: "TS 7 + Tailwind 3" },
-        { label: "Testing", value: "node --test" },
-        { label: "Offline Slip", value: "QR Code (Non-Govt)" }
+        { label: "Frontend", value: "React & Vite" },
+        { label: "Language", value: "TypeScript" },
+        { label: "Styling", value: "Tailwind CSS" },
+        { label: "Access", value: "Public Repository" }
       ],
       gallery: [
         {
           img: "assets/ui_live_tracking.jpg",
-          title: "Fail-Closed Fare Checker",
-          description: "Shows 'Fare not yet verified' instead of guessing when Gazette PDFs or implementing schedules have not yet been verified."
+          title: "Route-to-Fare Checker",
+          description: "Simple fare lookup designed to show verified-only rates instead of guessing unverified fares."
         },
         {
           img: "assets/ui_offline_navigation.jpg",
-          title: "Verified Helplines & Comparison Draft",
-          description: "Separates emergency (112, 108, 181), NHAI (1033), and JKRTC contacts with scope notes and editable external complaint drafts."
+          title: "Helplines & Reference Slip",
+          description: "Includes an offline QR journey reference slip, fare comparison draft tool, and verified helpline directory."
         }
       ],
       canvasConfig: {
@@ -56,34 +56,34 @@ const CaseStudySystem = {
     },
 
     bhat: {
-      tag: "PRJ_02 // REAL ESTATE PLATFORM",
-      title: "BHAT Properties — Srinagar Real Estate Website",
-      subtitle: "Next.js 15 App Router · Dooru Bemina, Srinagar",
+      tag: "REAL ESTATE PLATFORM · CLIENT PROJECT",
+      title: "BHAT Properties",
+      subtitle: "Modern Real Estate Website · Srinagar",
       heroImg: "assets/safar_corridor_hero.jpg",
       beforeImg: "assets/dispatch_manual_before.jpg",
       afterImg: "assets/dispatch_live_after.jpg",
       stats: [
-        { label: "Service Sections", value: 6, unit: "categories" },
-        { label: "Next.js Version", value: 15, unit: "App Router" },
-        { label: "Fake Listings", value: 0, unit: "verified only" }
+        { label: "Service Sections", value: 6, unit: "dedicated pages" },
+        { label: "Listings", value: "Filterable", unit: "shareable links" },
+        { label: "Inquiries", value: "Instant", unit: "WhatsApp & email" }
       ],
       metrics: [
-        { label: "Stack", value: "Next 15 + React 19" },
-        { label: "Validation", value: "Zod (Client/Server)" },
-        { label: "Contact API", value: "Resend / 503 WA" },
-        { label: "SEO", value: "JSON-LD + Sitemap" }
+        { label: "Framework", value: "Next.js & React" },
+        { label: "Language", value: "TypeScript" },
+        { label: "Styling", value: "Tailwind CSS" },
+        { label: "Design", value: "Mobile-First" }
       ],
       gallery: [
         {
           img: "assets/ui_live_tracking.jpg",
-          title: "Filterable Property Directory",
-          description: "Shareable URL search parameters, honest empty states, and individual /properties/[slug] pages with prefilled WhatsApp inquiries."
+          title: "Property Directory & Inquiries",
+          description: "Filterable and sortable property directory with shareable listing pages and instant WhatsApp and email inquiries."
         }
       ],
       canvasConfig: {
         routeWaypoints: [
-          { lat: 34.0837, lng: 74.7973, name: "Dooru Bemina" },
-          { lat: 34.1000, lng: 74.8200, name: "Srinagar" }
+          { lat: 34.0837, lng: 74.7973, name: "Srinagar" },
+          { lat: 34.1000, lng: 74.8200, name: "City Center" }
         ],
         busCount: 4,
         gpsSampleRate: 20
@@ -91,34 +91,34 @@ const CaseStudySystem = {
     },
 
     woodcraft: {
-      tag: "PRJ_03 // INTERIOR & WOODWORK STUDIO",
-      title: "WOODCRAFT — Interior Design & Custom Woodwork",
-      subtitle: "Next.js 15 App Router · Dooru Bemina, Srinagar",
+      tag: "INTERIOR & WOODWORK · CLIENT PROJECT",
+      title: "WOODCRAFT",
+      subtitle: "Interior Design & Custom Woodwork · Srinagar",
       heroImg: "assets/safar_corridor_hero.jpg",
       beforeImg: "assets/dispatch_manual_before.jpg",
       afterImg: "assets/dispatch_live_after.jpg",
       stats: [
-        { label: "Service Categories", value: 6, unit: "custom woodwork" },
-        { label: "Next.js Version", value: 15, unit: "App Router" },
-        { label: "Fake Reviews", value: 0, unit: "hidden until real" }
+        { label: "Services", value: 6, unit: "woodwork categories" },
+        { label: "Portfolio", value: "Lightbox", unit: "filterable gallery" },
+        { label: "Quotes", value: "Direct", unit: "WhatsApp requests" }
       ],
       metrics: [
-        { label: "Stack", value: "Next 15 + React 19" },
-        { label: "Styling", value: "Tailwind CSS v4" },
-        { label: "Gallery", value: "Filter + Lightbox" },
-        { label: "Contact API", value: "Resend / 503 WA" }
+        { label: "Framework", value: "Next.js & React" },
+        { label: "Language", value: "TypeScript" },
+        { label: "Styling", value: "Tailwind CSS" },
+        { label: "Visibility", value: "Local Search Ready" }
       ],
       gallery: [
         {
           img: "assets/ui_offline_navigation.jpg",
-          title: "Service Quote Builder",
-          description: "Warm walnut-and-teak editorial aesthetic with 6 service categories, interactive lightbox gallery, and one-click WhatsApp quote fallback."
+          title: "Gallery & Quote Requests",
+          description: "Filterable project gallery with lightbox preview, six custom woodwork service categories, and direct WhatsApp quote requests."
         }
       ],
       canvasConfig: {
         routeWaypoints: [
-          { lat: 34.0837, lng: 74.7973, name: "Dooru Bemina" },
-          { lat: 34.1200, lng: 74.8400, name: "Srinagar Studio" }
+          { lat: 34.0837, lng: 74.7973, name: "Srinagar" },
+          { lat: 34.1200, lng: 74.8400, name: "Studio" }
         ],
         busCount: 4,
         gpsSampleRate: 20
@@ -126,34 +126,34 @@ const CaseStudySystem = {
     },
 
     portfolio: {
-      tag: "PRJ_04 // PERSONAL SITE · PUBLIC REPO",
-      title: "Farhaan Bashir — Editorial Portfolio",
-      subtitle: "Zero-Build HTML/CSS/JS · GitHub Pages CI/CD",
+      tag: "PERSONAL WEBSITE · PUBLIC REPOSITORY",
+      title: "Developer Portfolio",
+      subtitle: "Editorial Dual-Theme Portfolio Website",
       heroImg: "assets/safar_corridor_hero.jpg",
       beforeImg: "assets/dispatch_manual_before.jpg",
       afterImg: "assets/dispatch_live_after.jpg",
       stats: [
-        { label: "Projects Featured", value: 4, unit: "real builds" },
-        { label: "Color Themes", value: 2, unit: "Dark / Light" },
-        { label: "Build Step", value: 0, unit: "static deploy" }
+        { label: "Projects", value: 4, unit: "featured builds" },
+        { label: "Themes", value: 2, unit: "dark & light" },
+        { label: "Loading", value: "Fast", unit: "minimal static site" }
       ],
       metrics: [
-        { label: "Typography", value: "Newsreader + Mono" },
-        { label: "Hosting", value: "GitHub Pages" },
-        { label: "Contact Flow", value: "Honest mailto:" },
-        { label: "Accessibility", value: "Keyboard + ARIA" }
+        { label: "Markup", value: "HTML" },
+        { label: "Styling", value: "CSS" },
+        { label: "Interactivity", value: "JavaScript" },
+        { label: "Access", value: "Public Repository" }
       ],
       gallery: [
         {
           img: "assets/ui_live_tracking.jpg",
-          title: "Editorial Dual-Theme Portfolio",
-          description: "Responsive portfolio showcasing real civic-tech and Next.js client work with keyboard-accessible case study navigation."
+          title: "Responsive Editorial Layout",
+          description: "Clean, fast-loading portfolio with a dark and light toggle and interactive project overview cards."
         }
       ],
       canvasConfig: {
         routeWaypoints: [
-          { lat: 34.0837, lng: 74.7973, name: "GitHub" },
-          { lat: 34.1500, lng: 74.9000, name: "Pages" }
+          { lat: 34.0837, lng: 74.7973, name: "Portfolio" },
+          { lat: 34.1500, lng: 74.9000, name: "Live" }
         ],
         busCount: 3,
         gpsSampleRate: 15
