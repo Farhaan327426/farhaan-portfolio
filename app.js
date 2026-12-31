@@ -7,31 +7,14 @@
    CENTRALIZED PORTFOLIO STATE LAYER
    ========================================================================== */
 const PortfolioState = {
-  theme: null,
   activeSection: null,
   isMobile: false,
   mobileDrawerOpen: false,
 
   init() {
-    this.theme = this.loadTheme();
+    document.documentElement.setAttribute("data-theme", "light");
     this.detectMobileBreakpoint();
     return this;
-  },
-
-  loadTheme() {
-    const saved = localStorage.getItem("fb_portfolio_theme");
-    if (saved) return saved;
-    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "dark";
-  },
-
-  setTheme(theme) {
-    this.theme = theme;
-    document.documentElement.setAttribute("data-theme", theme);
-    const themeLabel = document.getElementById("themeLabel");
-    if (themeLabel) {
-      themeLabel.textContent = theme.toUpperCase();
-    }
-    localStorage.setItem("fb_portfolio_theme", theme);
   },
 
   setMobileDrawer(isOpen) {
@@ -53,13 +36,11 @@ const PortfolioState = {
    ========================================================================== */
 function startPortfolioEngine() {
   PortfolioState.init();
-  initThemeEngine();
   initMobileNavigation();
   initImageFallbacks();
   initContactForm();
   initScrollObserver();
   attachResizeObserver();
-  attachSystemPreferenceListener();
 
   if (window.CaseStudySystem && typeof window.CaseStudySystem.init === "function") {
     window.CaseStudySystem.init();
@@ -70,28 +51,6 @@ if (document.readyState === "loading") {
   document.addEventListener("DOMContentLoaded", startPortfolioEngine);
 } else {
   startPortfolioEngine();
-}
-
-/* ==========================================================================
-   1. Theme Management Engine
-   ========================================================================== */
-function initThemeEngine() {
-  const themeToggle = document.getElementById("themeToggle");
-  if (themeToggle) {
-    themeToggle.addEventListener("click", () => {
-      const newTheme = PortfolioState.theme === "dark" ? "light" : "dark";
-      PortfolioState.setTheme(newTheme);
-    });
-  }
-}
-
-function attachSystemPreferenceListener() {
-  const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
-  mediaQuery.addEventListener("change", (e) => {
-    if (!localStorage.getItem("fb_portfolio_theme")) {
-      PortfolioState.setTheme(e.matches ? "dark" : "light");
-    }
-  });
 }
 
 /* ==========================================================================
@@ -139,6 +98,15 @@ function initContactForm() {
   const form = document.getElementById("contactForm");
   if (!form) return;
 
+  let selectedTopic = "Client Website";
+  form.querySelectorAll(".topic-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      form.querySelectorAll(".topic-chip").forEach((c) => c.classList.remove("active"));
+      chip.classList.add("active");
+      selectedTopic = chip.getAttribute("data-topic") || "General Inquiry";
+    });
+  });
+
   form.addEventListener("submit", (e) => {
     e.preventDefault();
 
@@ -146,8 +114,8 @@ function initContactForm() {
     const email = document.getElementById("userEmail")?.value.trim() || "";
     const message = document.getElementById("userMessage")?.value.trim() || "";
 
-    const subject = encodeURIComponent(`Portfolio Inquiry from ${name || "Visitor"}`);
-    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+    const subject = encodeURIComponent(`[${selectedTopic}] Inquiry from ${name || "Visitor"}`);
+    const body = encodeURIComponent(`Topic: ${selectedTopic}\nName: ${name}\nEmail: ${email}\n\n${message}`);
     window.location.href = `mailto:farhanbashir327426@gmail.com?subject=${subject}&body=${body}`;
 
     showContactNotification(name || "there");

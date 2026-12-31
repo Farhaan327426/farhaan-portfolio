@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=4.0">
+  <link rel="stylesheet" href="style.css?v=4.1">
   <link rel="stylesheet" href="case-study-styles.css?v=3.1">
 </head>
 <body>
@@ -32,10 +32,6 @@
       </nav>
 
       <div class="header-right-actions">
-        <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Color Theme" title="Toggle Light / Dark theme">
-          <span class="theme-icon" aria-hidden="true">◐</span>
-          <span class="theme-label" id="themeLabel">Dark</span>
-        </button>
         <a href="https://github.com/Farhaan327426" target="_blank" rel="noopener noreferrer" class="btn-github">
           GitHub ↗
         </a>
@@ -282,29 +278,44 @@
       </div>
     </section>
 
-    <!-- Section 03: Contact (Direct Hyperlinked Vectors, mailto: and tel: URIs, Zero QR Code dependencies) -->
+    <!-- Section 03: Contact -->
     <section class="section-pad contact-section" id="contact">
       <div class="shell">
         <div class="section-header">
-          <span class="section-tag">03 / Connectivity</span>
-          <h2 class="section-title">Direct Contact &amp; Inquiries</h2>
+          <span class="section-tag">03 / Start a Conversation</span>
+          <h2 class="section-title">Let’s Build Something Useful</h2>
         </div>
 
         <div class="contact-layout">
 
-          <!-- Left Column: Standard Hyperlinked Contact Vectors -->
+          <!-- Left Column: Direct Channels -->
           <div class="contact-vectors-card">
-            <h3 class="contact-vectors-title">Direct Engineering Vectors</h3>
+            <div class="contact-availability">
+              <span class="status-dot"></span>
+              <span>Available for select projects · Replies within 24h</span>
+            </div>
+
+            <h3 class="contact-vectors-title">Direct Channels</h3>
             <p class="contact-vectors-desc">
-              Connect directly regarding systems architecture, transit consulting, or advisory engineering roles.
+              Have a product idea, client website, or civic tool in mind? Reach out through whichever channel fits best.
             </p>
 
             <div class="vector-links">
+              <!-- Featured WhatsApp Channel -->
+              <a href="https://wa.me/917889971493" target="_blank" rel="noopener noreferrer" class="vector-link featured" id="whatsappContactLink">
+                <span class="vector-icon-box" aria-hidden="true">💬</span>
+                <div class="vector-info">
+                  <span class="vector-label">WHATSAPP · FASTEST RESPONSE</span>
+                  <span class="vector-val">+91 7889971493</span>
+                </div>
+                <span class="vector-arrow">↗</span>
+              </a>
+
               <!-- Direct mailto: URI -->
               <a href="mailto:farhanbashir327426@gmail.com" class="vector-link" id="emailContactLink">
-                <span class="vector-icon">✉</span>
+                <span class="vector-icon-box" aria-hidden="true">✉</span>
                 <div class="vector-info">
-                  <span class="vector-label">DIRECT ELECTRONIC MAIL</span>
+                  <span class="vector-label">EMAIL</span>
                   <span class="vector-val">farhanbashir327426@gmail.com</span>
                 </div>
                 <span class="vector-arrow">↗</span>
@@ -312,19 +323,9 @@
 
               <!-- Direct tel: URI -->
               <a href="tel:+917889971493" class="vector-link" id="phoneContactLink">
-                <span class="vector-icon">☎</span>
+                <span class="vector-icon-box" aria-hidden="true">☎</span>
                 <div class="vector-info">
-                  <span class="vector-label">TELEPHONE</span>
-                  <span class="vector-val">+91 7889971493</span>
-                </div>
-                <span class="vector-arrow">↗</span>
-              </a>
-
-              <!-- Direct WhatsApp link -->
-              <a href="https://wa.me/917889971493" target="_blank" rel="noopener noreferrer" class="vector-link" id="whatsappContactLink">
-                <span class="vector-icon">💬</span>
-                <div class="vector-info">
-                  <span class="vector-label">WHATSAPP</span>
+                  <span class="vector-label">PHONE</span>
                   <span class="vector-val">+91 7889971493</span>
                 </div>
                 <span class="vector-arrow">↗</span>
@@ -332,28 +333,43 @@
 
               <!-- Direct GitHub link -->
               <a href="https://github.com/Farhaan327426" target="_blank" rel="noopener noreferrer" class="vector-link" id="githubContactLink">
-                <span class="vector-icon">🐙</span>
+                <span class="vector-icon-box" aria-hidden="true">⌘</span>
                 <div class="vector-info">
-                  <span class="vector-label">OPEN SOURCE REPOSITORIES</span>
+                  <span class="vector-label">GITHUB</span>
                   <span class="vector-val">github.com/Farhaan327426</span>
                 </div>
                 <span class="vector-arrow">↗</span>
               </a>
 
-              <!-- Geographic Location vector -->
+              <!-- Geographic Location -->
               <div class="vector-link static">
-                <span class="vector-icon">📍</span>
+                <span class="vector-icon-box" aria-hidden="true">📍</span>
                 <div class="vector-info">
-                  <span class="vector-label">ENGINEERING BASE</span>
+                  <span class="vector-label">BASED IN</span>
                   <span class="vector-val">Srinagar, Jammu &amp; Kashmir, India</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Right Column: Dispatch Form -->
+          <!-- Right Column: Interactive Inquiry Form -->
           <div class="contact-form-card">
+            <h3 class="contact-form-title">Send a Quick Brief</h3>
+            <p class="contact-form-desc">
+              Pick a topic and share a few details about what you’re building.
+            </p>
+
             <form class="editorial-form" id="contactForm">
+              <div class="input-field">
+                <label>TOPIC</label>
+                <div class="topic-chips" role="group" aria-label="Inquiry topic">
+                  <button type="button" class="topic-chip active" data-topic="Client Website">Client Website</button>
+                  <button type="button" class="topic-chip" data-topic="Web App">Web App</button>
+                  <button type="button" class="topic-chip" data-topic="Civic Tool">Civic Tool</button>
+                  <button type="button" class="topic-chip" data-topic="General Inquiry">General</button>
+                </div>
+              </div>
+
               <div class="input-field">
                 <label for="userName">YOUR NAME *</label>
                 <input type="text" id="userName" name="userName" placeholder="e.g. Tanzeel Salfi" required>
@@ -365,12 +381,12 @@
               </div>
 
               <div class="input-field">
-                <label for="userMessage">MESSAGE / PROPOSAL *</label>
-                <textarea id="userMessage" name="userMessage" rows="4" placeholder="Detail your systems challenge, route architecture inquiry, or project..." required maxlength="500"></textarea>
+                <label for="userMessage">PROJECT DETAILS *</label>
+                <textarea id="userMessage" name="userMessage" rows="4" placeholder="What are you building, what timeline do you have in mind, and how can I help?" required maxlength="500"></textarea>
               </div>
 
               <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
-                Dispatch Message ➔
+                Send Message →
               </button>
             </form>
           </div>
