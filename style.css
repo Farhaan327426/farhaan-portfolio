@@ -866,7 +866,7 @@ textarea {
   gap: var(--space-1);
 }
 
-.domain-tech-list li code {
+.domain-tech-list li {
   display: block;
   background: var(--glass-elevated);
   border: 1px solid var(--border-subtle);
